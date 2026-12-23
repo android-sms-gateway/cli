@@ -6,7 +6,6 @@ import (
 	"strings"
 
 	"github.com/android-sms-gateway/cli/pkg/io/tabular"
-	"github.com/samber/lo"
 )
 
 func ParseColumnMapping(raw string) (map[string]string, error) {
@@ -94,7 +93,7 @@ func parsePriority(record tabular.Record, mapping map[string]string) (*int8, err
 		return nil, fmt.Errorf("invalid priority: %w", err)
 	}
 
-	return lo.ToPtr(int8(priority)), nil
+	return new(int8(priority)), nil
 }
 
 func mapRow(record tabular.Record, mapping map[string]string) (SendRow, error) {

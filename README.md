@@ -120,7 +120,9 @@ smsgate send --phones '+12025550123' --sim-number 2 'Message'
 
 # Send with priority (>=100 bypasses limits)
 smsgate send --phones '+12025550123' --priority 100 'Urgent message'
+```
 
+```bash
 # Send with time-to-live (TTL)
 smsgate send --phones '+12025550123' --ttl 1h30m 'Expiring message'
 
@@ -138,11 +140,15 @@ smsgate send --phones '+12025550123' --device-active-within 12 'Message'
 
 # Schedule delivery (RFC3339 format)
 smsgate send --phones '+12025550123' --schedule-at '2026-12-31T23:59:59Z' 'Message'
+```
 
+```bash
 # Send data message (base64 encoded)
 echo -n 'hello world' | base64
 smsgate send --phones '+12025550123' --data --data-port 12345 'aGVsbG8gd29ybGQ='
+```
 
+```bash
 # Send MMS with subject and multiple attachments
 smsgate send --mms --subject 'Project update' --phones '+12025550123' \
   --attachment /path/to/report.pdf \
@@ -308,7 +314,7 @@ smsgate webhooks list
 smsgate webhooks delete <webhook-id>
 ```
 
-**Supported webhook events:** `sms:received`, `sms:sent`, `sms:failed`, `device:connected`, `device:disconnected`
+**Supported webhook events:** `sms:received`, `sms:data-received`, `message:sent`, `message:delivered`, `message:failed`, `message:cancelled`, `system:ping`, `mms:received`, `mms:downloaded`, `app:started`, `sms:batch:received`, `sms:batch:data-received`, `mms:batch:received`, `mms:batch:downloaded`
 
 ### Getting logs
 
