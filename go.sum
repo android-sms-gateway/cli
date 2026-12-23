@@ -2,6 +2,8 @@ github.com/android-sms-gateway/client-go v1.15.0 h1:R/U8nlE5G3Ie6j9cCows4b0IfCcj
 github.com/android-sms-gateway/client-go v1.15.0/go.mod h1:DQsReciU1xcaVW3T5Z2bqslNdsAwCFCtghawmA6g6L4=
 github.com/android-sms-gateway/client-go v1.16.3 h1:C7FP9xD7GwJvCDxd53ffCKV6RSw08DGbTFocYEI6IaA=
 github.com/android-sms-gateway/client-go v1.16.3/go.mod h1:DQsReciU1xcaVW3T5Z2bqslNdsAwCFCtghawmA6g6L4=
+github.com/android-sms-gateway/client-go v1.20.0 h1:GTrlw3HWBTMGjN0d0fjIum69j9aVBTWuZ3DiI5wURvI=
+github.com/android-sms-gateway/client-go v1.20.0/go.mod h1:DQsReciU1xcaVW3T5Z2bqslNdsAwCFCtghawmA6g6L4=
 github.com/cpuguy83/go-md2man/v2 v2.0.7 h1:zbFlGlXEAKlwXpmvle3d8Oe3YnkKIK4xSRTd3sHPnBo=
 github.com/cpuguy83/go-md2man/v2 v2.0.7/go.mod h1:oOW0eioCTA6cOiMLiUPZOpcVxMig6NIQQ7OS05n1F4g=
 github.com/davecgh/go-spew v1.1.1 h1:vj9j/u1bqnvCEfJOwUhtlOARqs3+rkHYY13jYWTU97c=
