@@ -3,7 +3,7 @@ module github.com/android-sms-gateway/cli
 go 1.26.0
 
 require (
-	github.com/android-sms-gateway/client-go v1.16.3
+	github.com/android-sms-gateway/client-go v1.20.0
 	github.com/google/uuid v1.6.0
 	github.com/joho/godotenv v1.5.1
 	github.com/samber/lo v1.53.0
