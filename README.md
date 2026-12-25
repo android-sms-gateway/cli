@@ -308,7 +308,7 @@ smsgate webhooks list
 smsgate webhooks delete <webhook-id>
 ```
 
-**Supported webhook events:** `sms:received`, `sms:sent`, `sms:failed`, `device:connected`, `device:disconnected`
+**Supported webhook events:** `sms:received`, `sms:sent`, `sms:failed`, `device:connected`, `device:disconnected`, `message:sent`, `message:delivered`, `message:failed`, `message:cancelled`
 
 ### Getting logs
 
