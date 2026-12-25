@@ -9,7 +9,6 @@ import (
 	"github.com/android-sms-gateway/cli/internal/core/codes"
 	"github.com/android-sms-gateway/cli/internal/utils/metadata"
 	"github.com/android-sms-gateway/client-go/smsgateway"
-	"github.com/samber/lo"
 	"github.com/urfave/cli/v2"
 )
 
@@ -63,7 +62,7 @@ func registerCmd() *cli.Command {
 
 			var deviceID *string
 			if did := c.String("device-id"); did != "" {
-				deviceID = lo.ToPtr(did)
+				deviceID = new(did)
 			}
 
 			client := metadata.GetClient(c.App.Metadata)
