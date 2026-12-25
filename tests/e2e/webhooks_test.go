@@ -45,6 +45,34 @@ func TestWebhookRegisterValid(t *testing.T) {
 			id:         "",
 			expectJSON: true,
 		},
+		{
+			name:       "register webhook with `message:sent` event",
+			url:        "https://example.com/message-status",
+			event:      "message:sent",
+			id:         "",
+			expectJSON: true,
+		},
+		{
+			name:       "register webhook with `message:delivered` event",
+			url:        "https://example.com/message-delivery",
+			event:      "message:delivered",
+			id:         "",
+			expectJSON: true,
+		},
+		{
+			name:       "register webhook with `message:failed` event",
+			url:        "https://example.com/message-failure",
+			event:      "message:failed",
+			id:         "",
+			expectJSON: true,
+		},
+		{
+			name:       "register webhook with `message:cancelled` event",
+			url:        "https://example.com/message-cancel",
+			event:      "message:cancelled",
+			id:         "",
+			expectJSON: true,
+		},
 	}
 
 	for _, tt := range tests {
